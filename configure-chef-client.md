@@ -44,3 +44,7 @@ You can create an IAM Policy using the below, where ORGANISATION-NAME is the nam
 ```
 
 It's then good practice to assign this role to any instance you're standing up so it can access otherwise private bucket.
+
+
+#### Freezing the version of chef-client
+The script will currently download chef_12.10.24-1_amd64.deb from chef.io - you might want to add this to your bucket as well, in case it is removed from the chef servers.
